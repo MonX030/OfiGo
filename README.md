@@ -30,7 +30,7 @@ Encontrar un plomero, electricista o carpintero confiable suele depender de reco
 
 **OfiGo** resuelve ambos lados en una sola app Android. El cliente publica lo que necesita con un asistente guiado, compara cotizaciones de técnicos cercanos y confirma la visita sin publicar su dirección exacta. El trabajador explora solicitudes por oficio y distancia, envía su propuesta y coordina el servicio. Como diferenciador, OfiGo contempla la **facturación para comercios e instituciones** que necesitan comprobar fiscalmente sus gastos de mantenimiento (insignia «Facturación disponible» y comprobante CFDI representado en el prototipo).
 
-Es el proyecto integrador del equipo **Tici** (4.º C, TSU en Desarrollo de Software Multiplataforma, UTXJ), presentado en la **6.ª Demostración de Proyectos Integradores 2026**, Categoría 2: Prototipo Tecnológico.
+Es el proyecto integrador del equipo **Tici** (4.º C, TSU en Desarrollo de Software Multiplataforma, UTXJ), presentado en la **6.ª Demostración de Proyectos Integradores 2026**, Categoría 2: Prototipo Tecnológico. La app está enfocada en su región: **Xicotepec de Juárez y la Sierra Norte de Puebla** (Villa Ávila Camacho, Huauchinango, Nuevo Necaxa, Zihuateutla y Jalpan), con colonias y códigos postales reales de la zona.
 
 ## Cómo funciona
 
@@ -69,6 +69,23 @@ Es el proyecto integrador del equipo **Tici** (4.º C, TSU en Desarrollo de Soft
 - **Acceso completo**: registro con verificación, recuperación de contraseña, selección de rol cliente/trabajador y **medidor de seguridad de contraseña** en tiempo real (novedad de la v1.2).
 - **Estados cuidados**: carga, lista vacía, sin conexión, notificaciones y apariencia clara/oscura/automática.
 - **Facturación representada**: vistas de comprobante con PDF y XML de ejemplo para el flujo B2B.
+- **Contraseñas protegidas**: se guardan con hash SHA-256 y sal aleatoria (`java.security`), nunca en texto plano.
+
+## Arquitectura y tecnología
+
+| Tecnología | Uso en OfiGo |
+|---|---|
+| **Kotlin 1.9.24** | Todo el código fuente: 49 archivos, unas 4,600 líneas |
+| **Android SDK (API 34) · Views nativas** | Interfaz con vistas de Android, sin bibliotecas externas ni AndroidX |
+| **Kit visual propio** | Componentes creados con funciones de Kotlin: mismos tamaños, radios y colores en todas las pantallas, y modo claro/oscuro redibujando la paleta |
+| **Una Activity por pantalla** | Navegación natural con el botón Atrás y correspondencia directa con el diseño |
+| **SharedPreferences** | Estado local de la app (cuenta, solicitud, propuesta, chat, preferencias); funciona sin servidor |
+| **java.security (SHA-256 + SecureRandom)** | Cifrado de contraseñas con sal aleatoria |
+| **Material Symbols Rounded** | 40 iconos convertidos a vectores de Android (Apache 2.0) |
+| **Tipografía Inter** | Fuente de la interfaz (SIL Open Font License) |
+| **Gradle 8.9 + AGP 8.7.3** | Compilación en Android Studio; compatible con Android 7.0 (API 24) en adelante |
+
+Los datos de la zona (localidades, colonias, códigos postales, trabajos y técnicos de ejemplo) viven en un solo archivo, `DemoData`, para adaptarlos a otra región sin tocar el resto del código. El detalle completo está en el [manual de la aplicación](docs/manual-de-la-aplicacion.pdf).
 
 ## Cómo ejecutarla
 
@@ -130,7 +147,6 @@ Cada pantalla es una `Activity` de Kotlin; la interfaz se construye con vistas n
 | [Reporte de diseño y prototipado](docs/reporte-diseno-y-prototipado.pdf) | Proceso de diseño, wireframes, navegación, mockups, interacción y accesibilidad (19 págs.) |
 | [Requisitos](docs/requisitos.md) | Requisitos funcionales y no funcionales con criterios de aceptación |
 | [Recorrido usable](docs/recorrido-usable-maria-lopez.pdf) | Tarea de gestión digital con las pantallas reales y criterios verificables |
-| [Recorrido usable en parejas](docs/recorrido-usable-parejas.pdf) | Criterios de usabilidad y prueba breve de contratación de plomería |
 | [CHANGELOG](CHANGELOG.md) | Historial de entregas y versiones |
 
 ## Equipo Tici
