@@ -126,6 +126,7 @@ Cada pantalla es una `Activity` de Kotlin; la interfaz se construye con vistas n
 | Documento | Contenido |
 |---|---|
 | [Ficha técnica](docs/ficha-tecnica.md) · [PDF](docs/ficha-tecnica-prototipo.pdf) | Problemática, solución, diferenciador y viabilidad del prototipo |
+| [Manual de la aplicación](docs/manual-de-la-aplicacion.pdf) | Funcionalidades, construcción y estructura del proyecto de Android Studio (56 págs.) |
 | [Reporte de diseño y prototipado](docs/reporte-diseno-y-prototipado.pdf) | Proceso de diseño, wireframes, navegación, mockups, interacción y accesibilidad (19 págs.) |
 | [Requisitos](docs/requisitos.md) | Requisitos funcionales y no funcionales con criterios de aceptación |
 | [Recorrido usable](docs/recorrido-usable-maria-lopez.pdf) | Tarea de gestión digital con las pantallas reales y criterios verificables |
