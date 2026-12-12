@@ -54,10 +54,13 @@ Es el proyecto integrador del equipo **Tici** (4.º C, TSU en Desarrollo de Soft
 
 <p align="center">
   <a href="https://youtu.be/IM1q6RLkYZw">
-    <img src="https://img.youtube.com/vi/IM1q6RLkYZw/hqdefault.jpg" alt="Video demostrativo de OfiGo en YouTube" width="480">
+    <img src="https://img.youtube.com/vi/IM1q6RLkYZw/hqdefault.jpg" alt="Video demostrativo de OfiGo en YouTube" width="360">
+  </a>
+  <a href="https://youtu.be/QveZl7zBxqI">
+    <img src="https://img.youtube.com/vi/QveZl7zBxqI/hqdefault.jpg" alt="Video de OfiGo en YouTube" width="360">
   </a>
   <br>
-  <em>Video demostrativo del prototipo (clic para ver en YouTube)</em>
+  <em>Videos del prototipo (clic para ver en YouTube)</em>
 </p>
 
 ## Características
@@ -145,6 +148,7 @@ Cada pantalla es una `Activity` de Kotlin; la interfaz se construye con vistas n
 | [Ficha técnica](docs/ficha-tecnica.md) · [PDF](docs/ficha-tecnica-prototipo.pdf) | Problemática, solución, diferenciador y viabilidad del prototipo |
 | [Manual de la aplicación](docs/manual-de-la-aplicacion.pdf) | Funcionalidades, construcción y estructura del proyecto de Android Studio (56 págs.) |
 | [Reporte de diseño y prototipado](docs/reporte-diseno-y-prototipado.pdf) | Proceso de diseño, wireframes, navegación, mockups, interacción y accesibilidad (19 págs.) |
+| [Diseño del prototipo](docs/diseno-prototipo-figma.pdf) | Las 41 pantallas del prototipo de alta fidelidad exportadas de Figma |
 | [Requisitos](docs/requisitos.md) | Requisitos funcionales y no funcionales con criterios de aceptación |
 | [Recorrido usable](docs/recorrido-usable-maria-lopez.pdf) | Tarea de gestión digital con las pantallas reales y criterios verificables |
 | [CHANGELOG](CHANGELOG.md) | Historial de entregas y versiones |
