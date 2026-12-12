@@ -46,6 +46,20 @@ Es el proyecto integrador del equipo **Tici** (4.º C, TSU en Desarrollo de Soft
 3. **Coordina por chat** — acuerda día, hora y materiales dentro de la app.
 4. **Construye reputación** — perfil profesional con reseñas, portafolio y documentos.
 
+## Capturas
+
+| Inicio del cliente | Publicar en 4 pasos | Comparar propuestas | Visita confirmada | Trabajos cercanos |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/img/inicio-cliente.jpg" alt="Pantalla de inicio del cliente" width="170"> | <img src="docs/img/publicar-categoria.jpg" alt="Publicar trabajo, paso 1: categoría" width="170"> | <img src="docs/img/comparar-propuestas.jpg" alt="Lista de postulantes con precios y calificaciones" width="170"> | <img src="docs/img/visita-confirmada.jpg" alt="Visita confirmada con detalles acordados" width="170"> | <img src="docs/img/trabajos-cerca.jpg" alt="Vista del trabajador: trabajos cerca de ti" width="170"> |
+
+<p align="center">
+  <a href="https://youtu.be/IM1q6RLkYZw">
+    <img src="https://img.youtube.com/vi/IM1q6RLkYZw/hqdefault.jpg" alt="Video demostrativo de OfiGo en YouTube" width="480">
+  </a>
+  <br>
+  <em>Video demostrativo del prototipo (clic para ver en YouTube)</em>
+</p>
+
 ## Características
 
 - **37 pantallas implementadas** en Kotlin, a partir del prototipo de alta fidelidad de 41 pantallas diseñado en Figma (flujo del cliente, flujo del trabajador, sistema de diseño y modo oscuro).
