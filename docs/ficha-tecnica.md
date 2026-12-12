@@ -4,7 +4,7 @@
 
 Universidad Tecnológica de Xicotepec de Juárez · TSU en Desarrollo de Software Multiplataforma · 4.º cuatrimestre, grupo C
 
-**Equipo:** Rubén Morales Reyes (250854) · Felix Alain Tesilos Torres (251009) · Cristhian Azael Alvarado Escamilla (250677) · Jimena García Ramírez (250007)
+**Equipo:** Rubén Morales Reyes (250854) · Felix Alain Tesillos Torres (251009) · Cristhian Azael Alvarado Escamilla (250677) · Jimena García Ramírez (250007)
 
 > Versión en PDF: [ficha-tecnica-prototipo.pdf](ficha-tecnica-prototipo.pdf)
 
