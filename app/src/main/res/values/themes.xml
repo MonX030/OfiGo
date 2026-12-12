@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base sin barra de acción. El resto del estilo se dibuja desde el código (kit de componentes). -->
+    <style name="Theme.OfiGo" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/ofigo_primary</item>
+        <item name="android:colorAccent">@color/ofigo_primary</item>
+        <item name="android:colorPrimaryDark">@color/ofigo_background</item>
+        <item name="android:windowBackground">@color/ofigo_background</item>
+        <item name="android:statusBarColor">@color/ofigo_background</item>
+        <item name="android:navigationBarColor">@color/ofigo_background</item>
+        
+    </style>
+</resources>

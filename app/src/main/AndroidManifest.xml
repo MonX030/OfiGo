@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Único permiso: consultar si hay conexión para mostrar el aviso "Sin conexión".
+         La app NO declara INTERNET: no envía ni recibe datos. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".OfiGoApp"
+        android:allowBackup="false"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.OfiGo">
+
+        <!-- auth -->
+        <activity
+            android:name=".ui.auth.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.auth.RegisterActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.VerifyAccountActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.AccountConfirmedActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.RoleSelectActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.RecoverAccessActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.RecoverCodeActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.NewPasswordActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.auth.PasswordUpdatedActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+
+        <!-- client -->
+        <activity android:name=".ui.client.ClientHomeActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.PublishCategoryActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.PublishDescriptionActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.PublishLocationActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.PublishBudgetActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.ReviewRequestActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.RequestPublishedActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.ApplicantsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.ProposalDetailActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.ProfessionalProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.ProposalAcceptedActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.VisitConfirmedActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.RateJobActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.client.RatingThanksActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+
+        <!-- worker -->
+        <activity android:name=".ui.worker.WorkerJobsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.worker.JobDetailActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.worker.SendProposalActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.worker.ProposalSentActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.worker.MyApplicationsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.worker.WorkerAcceptedActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.worker.ConfirmAddressActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.worker.WorkerProfileActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+
+        <!-- shared -->
+        <activity android:name=".ui.shared.ChatActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.shared.InvoiceActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.shared.InvoicePdfActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.shared.InvoiceXmlActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.shared.NotificationsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".ui.shared.AccountSettingsActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>
