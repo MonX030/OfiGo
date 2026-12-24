@@ -157,10 +157,10 @@ Cada pantalla es una `Activity` de Kotlin; la interfaz se construye con vistas n
 
 <table>
   <tr>
-    <td align="center"><a href="https://github.com/MonX030"><img width="80" src="https://github.com/MonX030.png?size=100" alt="Rubén Morales Reyes"><br><strong>Rubén Morales Reyes</strong></a><br>250854 · Líder de equipo</td>
-    <td align="center"><a href="https://github.com/Alainn-te"><img width="80" src="https://github.com/Alainn-te.png?size=100" alt="Felix Alain Tesillos Torres"><br><strong>Felix Alain Tesillos Torres</strong></a><br>251009</td>
-    <td align="center"><a href="https://github.com/azaeleska"><img width="80" src="https://github.com/azaeleska.png?size=100" alt="Cristhian Azael Alvarado Escamilla"><br><strong>Cristhian Azael Alvarado Escamilla</strong></a><br>250677</td>
-    <td align="center"><a href="https://github.com/250007"><img width="80" src="https://github.com/250007.png?size=100" alt="Jimena García Ramírez"><br><strong>Jimena García Ramírez</strong></a><br>250007</td>
+    <td align="center"><a href="https://github.com/MonX030"><img width="80" src="https://github.com/MonX030.png?size=100" alt="Rubén Morales Reyes"><br><strong>Rubén Morales Reyes</strong></a><br>Líder de equipo</td>
+    <td align="center"><a href="https://github.com/Alainn-te"><img width="80" src="https://github.com/Alainn-te.png?size=100" alt="Felix Alain Tesillos Torres"><br><strong>Felix Alain Tesillos Torres</strong></a></td>
+    <td align="center"><a href="https://github.com/azaeleska"><img width="80" src="https://github.com/azaeleska.png?size=100" alt="Cristhian Azael Alvarado Escamilla"><br><strong>Cristhian Azael Alvarado Escamilla</strong></a></td>
+    <td align="center"><br><strong>Jimena García Ramírez</strong></td>
   </tr>
 </table>
 
